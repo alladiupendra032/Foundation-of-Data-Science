@@ -1,0 +1,20 @@
+[
+  {
+    "name":"Alice",
+    "age":22,
+    "scores.math":85,
+    "scores.science":80
+  },
+  {
+    "name":"Bob",
+    "age":25,
+    "scores.math":92,
+    "scores.science":88
+  },
+  {
+    "name":"Charlie",
+    "age":23,
+    "scores.math":78,
+    "scores.science":74
+  }
+]
